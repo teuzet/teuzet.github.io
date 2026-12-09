@@ -188,6 +188,7 @@ nav ul a:hover{color:var(--ink)}
 .lookw.merge .j2{transform:translateX(-56%) scale(.9);opacity:0}
 .gdw{background:var(--panel);padding:18px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
 .gdw>div>b{display:block;font-size:12px;font-weight:400;color:var(--acc);margin-bottom:8px}
+.gdw .gh{visibility:hidden}.gdw .ty{position:absolute;left:0;top:0;right:0}.gdw .q,.gdw .ag p,.gdw .ag em,.gdw .short{position:relative}
 .gdw .q{display:block;font-size:12.5px;color:var(--ink);min-height:1.4em;margin-bottom:10px}
 .gdw .ag{border-left:1px solid var(--line);padding:4px 0 4px 10px;margin-bottom:8px;transition:border-color .3s,opacity .3s}
 .gdw .ag i{display:block;font:normal 11px "JetBrains Mono",monospace;color:var(--mute)}
@@ -201,7 +202,7 @@ nav ul a:hover{color:var(--ink)}
 .gdw .tr s{position:absolute;left:0;top:0;bottom:0;background:#c96a5a;transition:width .6s,background .6s}
 .gdw .tr s.ok{background:#7fa58a}
 .gdw .m,.gdw .chg{display:block;font-size:12px;color:var(--mute);margin-top:6px;min-height:1.4em}
-.gdw .chg{color:var(--ink)}
+.gdw .chg{color:var(--ink);min-height:2.9em}
 .codew{background:var(--panel);padding:18px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
 .codew .core{border:1px solid rgba(159,178,198,.35);padding:12px}
 .codew .core>b{font-size:12px;font-weight:400;color:var(--acc)}
@@ -505,10 +506,14 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
   const ags=W.querySelector('.ags'),q=W.querySelector('.q'),sh=W.querySelector('.short');
   const bars=W.querySelector('.bars');bars.innerHTML=R.map(r=>`<div><span>${r}</span><span class="tr"><s></s></span><span class="v"></span></div>`).join('');
   const S=[...bars.querySelectorAll('s')],V=[...bars.querySelectorAll('.v')],m=W.querySelector('.m'),chg=W.querySelector('.chg');
-  async function tp(el,t){for(let k=0;k<=t.length;k+=2){el.textContent=t.slice(0,k);await wait(14)}el.textContent=t}
+  async function tp(el,t){el.innerHTML='<span class="gh"></span><span class="ty"></span>';el.firstChild.textContent=t;const y=el.lastChild;for(let k=0;k<=t.length;k+=2){y.textContent=t.slice(0,k);await wait(14)}y.textContent=t}
+  function fill(c){q.textContent=c.q;ags.innerHTML=c.a.map(a=>`<div class="ag"><i>${a[0]}</i><p>${a[1]}</p><em>critique: ${a[2]}</em></div>`).join('');sh.textContent=c.s+' → me'}
+  function fit(){W.style.minHeight='';let h=0;for(const c of Q){fill(c);h=Math.max(h,W.offsetHeight)}W.style.minHeight=(h+6)+'px';ags.innerHTML='';q.textContent='';sh.textContent=''}
+  fit();document.fonts&&document.fonts.ready.then(()=>{if(!running)fit()});addEventListener('resize',()=>{if(!running)fit()});let running=false;
   function setB(r){r.forEach((v,i)=>{S[i].style.width=v+'%';S[i].classList.toggle('ok',Math.abs(v-50)<=6);V[i].textContent=v+'%'})}
   let n=0;
   async function run(){
+   running=true;
    for(;;){
     const c=Q[n%Q.length];n++;
     ags.innerHTML=c.a.map(a=>`<div class="ag"><i>${a[0]}</i><p></p><em></em></div>`).join('');sh.textContent='';
