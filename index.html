@@ -27,6 +27,7 @@ img{display:block;max-width:100%}
 section{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--line)}
 h2.disp{font-size:clamp(30px,3.6vw,44px);margin-bottom:clamp(24px,3vw,40px)}
 .dim{filter:brightness(.5) saturate(.55);transition:filter .5s ease,transform .6s ease}
+.pos .dim{filter:brightness(.72) saturate(.8)}
 .lit .dim,.dim:hover,a:hover .dim,.pos:hover .dim,.pos:focus-within .dim{filter:none}
 @media(hover:none){.dim{filter:brightness(.8) saturate(.85)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -268,7 +269,7 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
  <video autoplay muted loop playsinline preload="auto" poster="img/reel-poster.jpg" aria-hidden="true"><source src="img/reel.mp4" type="video/mp4"></video>
  <div class="wrap"><div class="txt">
   <h1 class="disp">I build games. Fast.</h1>
-  <p class="lede">14 years in game development: client and server code, game design, balance, tech art, 3D and animation. Now I run a multi-agent pipeline I built for myself: playable prototypes in days, and full games on the same technology.</p>
+  <p class="lede">14 years in game development: client and server code, game design, balance, tech art, 3D and animation. Now I run a multi-agent pipeline I built for myself: playable prototypes in days, and the same pipeline carries them all the way to a finished game.</p>
   <div class="stat"><div><b>24/7</b><span class="mute">the factory never stops</span></div></div>
   <div class="cta"><a class="btn" href="#contact">Get in touch</a><a class="link" href="#games">See the games</a></div>
  </div></div>
@@ -296,10 +297,10 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <section id="how"><div class="wrap">
  <h2 class="disp">How I build</h2>
  <div class="role">
-  <div><h3>I set the direction.</h3><p>I pick the concept, define what makes it fun and agree each sprint plan before any code is written.</p></div>
-  <div><h3>I built the pipeline to be stepped into.</h3><p>Every stage has review points where I take over by hand: tune a weapon live in the editor, repaint a texture, rewrite a rule.</p></div>
-  <div><h3>I judge, the agents iterate.</h3><p>Nothing ships on an AI score alone. Judges are calibrated on my marks, and night runs end in a review table on my phone.</p></div>
-  <div><h3>I improve the factory itself.</h3><p>When a result fails review, the fix goes into the pipeline, so the next game starts further ahead.</p></div>
+  <div><h3>Human direction, agent speed.</h3><p>I pick the concept, define what makes it fun and agree each sprint plan before any code is written.</p></div>
+  <div><h3>Hands on at every stage.</h3><p>Every stage has review points where I take over by hand: tune a weapon live in the editor, repaint a texture, rewrite a rule.</p></div>
+  <div><h3>Agents iterate. The verdict is human.</h3><p>Nothing ships on an AI score alone. Judges are calibrated on my marks, and night runs end in a review table on my phone.</p></div>
+  <div><h3>Every miss upgrades the factory.</h3><p>When a result fails review, the fix goes into the pipeline, so the next game starts further ahead.</p></div>
  </div>
 
  <div class="block" id="pipelines">
