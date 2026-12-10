@@ -410,7 +410,7 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 
 <script>
 {
- const games=[['Baddest of Boys',13,24],['Rudis',12,25],['Gut Bacteria',12,20],['Selfie Runner',12,16],['Meadow',27,33],['Banners',27,33],['Bumblebee',28,33],['reverse-rts',28,29],['Brushfight',29,31],['Grimm Sisters',30,38]];
+ const games=[['Baddest of Boys',13,24],['Rudis',12,25],['Gut Bacteria',12,20],['Selfie Runner',12,16],['Meadow',22,28],['Banners',22,30],['Bumblebee',23,28],['reverse-rts',23,24],['Brushfight',24,26],['Grimm Sisters',25,33]];
  const t0=10,span=30,tl=document.getElementById('tl');
  tl.insertAdjacentHTML('beforeend',games.map(([n,a,b])=>`<div class="row"><div class="lab">${n}</div><div class="track"><div class="bar" style="left:${((a-t0)/span*100).toFixed(1)}%;width:${Math.max(2.5,(b-a)/span*100).toFixed(1)}%"></div></div></div>`).join(''));
  const g=document.getElementById('grid30'),best=[7,16,23];
