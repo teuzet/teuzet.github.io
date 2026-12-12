@@ -62,8 +62,8 @@ nav ul a:hover{color:var(--ink)}
 .posters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
 .pos{display:flex;flex-direction:column;gap:14px;text-decoration:none}
 .pos .frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--panel)}
-.pos img{width:100%;height:100%;object-fit:cover}
-.pos:hover img{transform:scale(1.03)}
+.pos img,.pos video{width:100%;height:100%;object-fit:cover;display:block}
+.pos:hover img,.pos:hover video{transform:scale(1.03)}
 .pos .frame::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(8,9,10,.85));pointer-events:none}
 .pos h3{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;margin:0;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;line-height:1.1}
 .pos p{margin:0;color:#c9c6bf;font-size:15px}
@@ -287,8 +287,8 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <header class="hero" id="top">
  <video autoplay muted loop playsinline preload="auto" poster="img/reel3-poster.jpg" aria-hidden="true"><source src="img/reel3.mp4" type="video/mp4"></video>
  <div class="wrap"><div class="txt">
-  <h1 class="disp">I build games. Fast.</h1>
-  <p class="lede">14 years in game development: client and server code, game design, balance, tech art, 3D and animation. Now I run a multi-agent pipeline I built for myself: playable prototypes in days, and the same pipeline carries them all the way to a finished game.</p>
+  <h1 class="disp">I build games, fast.</h1>
+  <p class="lede">14 years in game development: client and server code, game design, balance, tech art, 3D and animation. Now I run a multi-agent pipeline I built for myself: playable prototypes in days, and the same pipeline carries them all the way to a complete game.</p>
   <div class="stat"><div><b>24/7</b><span class="mute">the factory never stops</span></div></div>
   <div class="cta"><a class="btn" href="#contact">Get in touch</a><a class="link" href="#games">See the games</a></div>
  </div></div>
@@ -298,14 +298,14 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <section id="games"><div class="wrap">
  <h2 class="disp">Selected games</h2>
  <div class="posters">
-  <a class="pos" href="#games" data-id="banners" data-video="img/pop-banners.mp4" data-desc="Lead a squad inside a battle of hundreds. Charge with the cavalry, drop meteors as a battle mage or burn the line as a fire drake, in an engraved tapestry look." data-tags="Battle tactics · PC"><div class="frame"><img class="dim" src="img/banners-poster.webp" alt="" loading="lazy"><h3>Banners</h3><span class="play mono">▶ watch</span></div><p>Lead a squad inside a battle of hundreds, with spells and a fire drake.</p><div class="meta mono"><span>Battle tactics</span></div></a>
-  <a class="pos" href="#games" data-id="toro" data-video="img/pop-toro.mp4" data-desc="You are livestreaming from a sunny Mediterranean courtyard, and a bull is loose. The camera is your phone at arm’s length, so you only see what is behind you. Trip rivals, spill the orange stall, keep the bull close in frame: the most viewers wins." data-tags="Physics party · 2–6 players"><div class="frame"><img class="dim" src="img/toro-poster.webp" alt="" loading="lazy"><h3>Toro Live</h3><span class="play mono">▶ watch</span></div><p>Livestream from a sunny courtyard while a bull is loose behind you.</p><div class="meta mono"><span>Physics party</span></div></a>
-  <a class="pos" href="#games" data-id="chew" data-video="img/pop-chew.mp4" data-desc="Bacteria brawl on a train of poop rolling through the gut. Bite perfect round scoops out of the food and out of the wagons under your rivals, and upgrade between trains with ironic biology." data-tags="Arcade brawler · 2–4 players"><div class="frame"><img class="dim" src="img/chew-poster.webp" alt="" loading="lazy"><h3>Chew Chew</h3><span class="play mono">▶ watch</span></div><p>Bacteria brawl on a poop train rolling through the gut.</p><div class="meta mono"><span>Arcade brawler</span></div></a>
-  <a class="pos" href="#games" data-id="bob" data-video="img/pop-bob.mp4" data-desc="You’re the dog, and your owner on the leash is the weapon. Spin them up, wrap the leash round a lamp post, bark back. Online physics fights on a beach, in a park and a snowy yard." data-tags="Physics brawler · 2–4 players online"><div class="frame"><img class="dim" src="img/bob-poster.webp" alt="" loading="lazy"><h3>Baddest of Boys</h3><span class="play mono">▶ watch</span></div><p>You’re the dog. Your owner is the weapon. Online physics fights for 2–4 players.</p><div class="meta mono"><span>Physics brawler</span></div></a>
-  <a class="pos" href="#games" data-id="bumblebee" data-video="img/pop-bumblebee.mp4" data-desc="You are a bumblebee in an old garden. Carry pollen from flower to flower, and a few days later a flower opens that never existed before. Real genetics under the petals." data-tags="Breeding · cosy"><div class="frame"><img class="dim" src="img/bumblebee-poster.webp" alt="" loading="lazy"><h3>Bumblebee</h3><span class="play mono">▶ watch</span></div><p>Carry pollen as a bumblebee and breed strange flowers with real genetics.</p><div class="meta mono"><span>Breeding</span></div></a>
-  <a class="pos" href="#games" data-id="brushfight" data-video="img/pop-brushfight.mp4" data-desc="Boss fights on a paper canvas. Fate sketches every life in ink, you answer in paint: every move leaves a stroke, and wet paint makes combos." data-tags="Boss fights · action"><div class="frame"><img class="dim" src="img/brushfight-poster.webp" alt="" loading="lazy"><h3>Brushfight</h3><span class="play mono">▶ watch</span></div><p>Boss fights on a paper canvas. Every move leaves paint, wet paint makes combos.</p><div class="meta mono"><span>Boss fights</span></div></a>
+  <a class="pos" href="#games" data-id="banners" data-video="img/pop-banners.mp4" data-desc="Lead a squad inside a battle of hundreds. Charge with the cavalry, drop meteors as a battle mage or burn the line as a firedrake, in an engraved tapestry look." data-tags="Battle tactics · PC"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-banners.jpg" src="img/card-banners.mp4"></video><h3>Banners</h3><span class="play mono">more ↗</span></div><p>Lead a squad inside a battle of hundreds, with spells and a firedrake.</p><div class="meta mono"><span>Battle tactics</span></div></a>
+  <a class="pos" href="#games" data-id="toro" data-video="img/pop-toro.mp4" data-desc="You are livestreaming from a sunny Mediterranean courtyard, and a bull is loose. The camera is your phone at arm’s length, so you only see what is behind you. Trip rivals, spill the orange stall, keep the bull close in frame: the most viewers wins." data-tags="Physics party · 2–6 players"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-toro.jpg" src="img/card-toro.mp4"></video><h3>Toro Live</h3><span class="play mono">more ↗</span></div><p>Livestream from a sunny courtyard while a bull is loose behind you.</p><div class="meta mono"><span>Physics party</span></div></a>
+  <a class="pos" href="#games" data-id="chew" data-video="img/pop-chew.mp4" data-desc="Bacteria brawl on a train of poop rolling through the gut. Bite perfect round scoops out of the food and out of the wagons under your rivals, and upgrade between trains with ironic biology." data-tags="Arcade brawler · 2–4 players"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-chew.jpg" src="img/card-chew.mp4"></video><h3>Chew Chew</h3><span class="play mono">more ↗</span></div><p>Bacteria brawl on a poop train rolling through the gut.</p><div class="meta mono"><span>Arcade brawler</span></div></a>
+  <a class="pos" href="#games" data-id="bob" data-video="img/pop-bob.mp4" data-desc="You’re the dog, and your owner on the leash is the weapon. Spin them up, wrap the leash round a lamp post, bark back. Online physics-based fights on a beach, in a park and a snowy yard." data-tags="Physics brawler · 2–4 players online"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-bob.jpg" src="img/card-bob.mp4"></video><h3>Baddest of Boys</h3><span class="play mono">more ↗</span></div><p>You’re the dog. Your owner is the weapon. Online physics-based fights for 2–4 players.</p><div class="meta mono"><span>Physics brawler</span></div></a>
+  <a class="pos" href="#games" data-id="bumblebee" data-video="img/pop-bumblebee.mp4" data-desc="You are a bumblebee in an old garden. Carry pollen from flower to flower, and a few days later a flower opens that never existed before. Real genetics under the petals." data-tags="Breeding · cosy"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-bumblebee.jpg" src="img/card-bumblebee.mp4"></video><h3>Bumblebee</h3><span class="play mono">more ↗</span></div><p>Carry pollen as a bumblebee and breed strange flowers with real genetics.</p><div class="meta mono"><span>Breeding</span></div></a>
+  <a class="pos" href="#games" data-id="brushfight" data-video="img/pop-brushfight.mp4" data-desc="Boss fights on a paper canvas. Fate sketches every life in ink, you answer in paint: every stroke stays on the canvas, and wet paint chains into combos." data-tags="Boss fights · action"><div class="frame"><video class="dim" muted loop playsinline preload="none" poster="img/card-brushfight.jpg" src="img/card-brushfight.mp4"></video><h3>Brushfight</h3><span class="play mono">more ↗</span></div><p>Boss fights on a paper canvas. Every stroke stays on the canvas, and wet paint chains into combos.</p><div class="meta mono"><span>Boss fights</span></div></a>
  </div>
- <p class="more">Hover a card for a look at the game. More games join as they become presentable.</p>
+ <p class="more">Hover a card to play it, click for more.</p>
  <div class="pop" id="pop" hidden><div class="pv"><video muted loop playsinline preload="none"></video></div><div class="pt"><h3></h3><p></p><span class="mono mute"></span></div><button class="x" aria-label="Close">×</button></div>
 </div></section>
 
@@ -319,8 +319,8 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <section id="how"><div class="wrap">
  <h2 class="disp">How I build</h2>
  <div class="role">
-  <div><h3>Human direction, agent speed.</h3><p>I pick the concept, define what makes it fun and agree each sprint plan before any code is written.</p></div>
-  <div><h3>Hands on at every stage.</h3><p>Every stage has review points where I take over by hand: tune a weapon live in the editor, repaint a texture, rewrite a rule.</p></div>
+  <div><h3>Human direction, agent speed.</h3><p>I pick a concept, define what makes it fun and approve each sprint plan before any code is written.</p></div>
+  <div><h3>Hands on at every stage.</h3><p>Every stage has review points where I take over by hand: tune a weapon in the editor while the game runs, repaint a texture, rewrite a rule.</p></div>
   <div><h3>Agents iterate. The verdict is human.</h3><p>Nothing ships on an AI score alone. Judges are calibrated on my marks, and night runs end in a review table on my phone.</p></div>
   <div><h3>Every miss upgrades the factory.</h3><p>When a result fails review, the fix goes into the pipeline, so the next game starts further ahead.</p></div>
  </div>
@@ -469,12 +469,18 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-si
   }
   function close(){card=null;pop.classList.remove('on');bg.classList.remove('on');v.pause();setTimeout(()=>{if(!card)pop.hidden=true},230)}
   document.querySelectorAll('.pos[data-video]').forEach(a=>{
-   a.addEventListener('click',e=>{e.preventDefault();clearTimeout(tOpen);open(a,true)});
+   const cv=a.querySelector('video');
+   a.addEventListener('click',e=>{e.preventDefault();cv.pause();open(a,true)});
    if(fine){
-    a.addEventListener('mouseenter',()=>{clearTimeout(tClose);clearTimeout(tOpen);tOpen=setTimeout(()=>open(a,false),280)});
-    a.addEventListener('mouseleave',()=>{clearTimeout(tOpen);if(!pop.classList.contains('modal'))tClose=setTimeout(close,160)});
+    a.addEventListener('mouseenter',()=>{cv.play().catch(()=>{})});
+    a.addEventListener('mouseleave',()=>{cv.pause()});
    }
   });
+  if(!fine){
+   // touch: each card plays while it is on screen
+   const io=new IntersectionObserver(es=>es.forEach(e=>{const cv=e.target.querySelector('video');if(e.isIntersecting&&e.intersectionRatio>.6)cv.play().catch(()=>{});else cv.pause()}),{threshold:[0,.6]});
+   document.querySelectorAll('.pos[data-video]').forEach(a=>io.observe(a));
+  }
   pop.addEventListener('mouseenter',()=>clearTimeout(tClose));
   pop.addEventListener('mouseleave',()=>{if(!pop.classList.contains('modal'))tClose=setTimeout(close,160)});
   pop.querySelector('.x').addEventListener('click',close);bg.addEventListener('click',close);
